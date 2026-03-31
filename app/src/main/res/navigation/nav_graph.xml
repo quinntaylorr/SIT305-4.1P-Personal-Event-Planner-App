@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/eventListFragment">
+
+    <!-- main screen showing all events -->
+    <fragment
+        android:id="@+id/eventListFragment"
+        android:name="com.example.personaleventplanner.EventListFragment"
+        android:label="Events"
+        tools:layout="@layout/fragment_event_list" />
+
+    <!-- screen for adding or editing an event -->
+    <fragment
+        android:id="@+id/addEditFragment"
+        android:name="com.example.personaleventplanner.AddEditFragment"
+        android:label="New Event"
+        tools:layout="@layout/fragment_add_edit" />
+
+</navigation>
